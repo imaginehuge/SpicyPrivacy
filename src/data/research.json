@@ -1,30 +1,29 @@
 [
   {
     "id": 1,
-    "title": "RESEARCH TITLE",
-    "description": "RESEARCH DESCRIPTION - This is where the a small and catchy description for the blog will go.",
-    "tags": ["Tag 1", "Tag 2", "Tag 3"],
-    "link": "https://example.com",
-    "source": "SpicyPrivacy Blog",
-    "date": "October 11, 2025",
-    "authors": "SpicyPrivacy Research Team"
+    "title": "From Article 21 to ₹250 Crore: India's Privacy Law",
+    "description": "India's DPDP Act didn't appear overnight. Trace it from the Supreme Court's 2017 privacy ruling to a six-year drafting saga and a phased rollout landing in May 2027.",
+    "tags": ["Privacy", "Trending"],
+    "link": "https://spicyprivacy.medium.com/from-article-21-to-250-crore-how-indias-privacy-law-actually-got-here-3312dc007979",
+    "source": "",
+    "date": "August 16, 2026",
+    "authors": "Arshit Srivastava"
   },
-  
   {
     "id": 2,
-    "title": "RESEARCH TITLE - 2",
-    "description": "222 RESEARCH DESCRIPTION - This is where the a small and catchy description for the blog will go.",
-    "tags": ["Tag 5", "Tag 2", "Tag 3"],
-    "link": "https://exampleblabla.com",
-    "source": "SpicyPrivacy Blog -- 2",
-    "date": "October 11, 2026",
-    "authors": "Same SpicyPrivacy Research Team"
+    "title": "Two Fiduciaries, One Dataset, Zero Clarity",
+    "description": "The DPDP Act names joint control without defining it, leaving co-processors each fully liable. Why a real-time consent ledger is the closest thing to a joint agreement.",
+    "tags": ["Privacy", "Security", "Trending"],
+    "link": "https://spicyprivacy.medium.com/two-fiduciaries-one-dataset-zero-clarity-the-case-for-real-time-consent-infrastructure-8ced2249c01e",
+    "source": "",
+    "date": "August 16, 2026",
+    "authors": "Arshit Srivastava"
   },
   {
     "id": 3,
-    "title": "The Data Hot Potato: Why South Asia's Privacy Problem Isn't Legal, It's Territorial",
+    "title": "The Data Hot Potato: South Asia's Real Privacy Problem",
     "description": "In South Asia, the real barrier to data protection isn't the law — it's a corporate game of hot potato over who actually owns the data, and who answers when it leaks.",
-    "tags": ["Privacy"],
+    "tags": ["AI Gov", "Privacy"],
     "link": "https://spicyprivacy.medium.com/the-data-hot-potato-why-south-asias-privacy-problem-isn-t-legal-it-s-territorial-3a20c245e5e1",
     "source": "",
     "date": "August 9, 2026",
