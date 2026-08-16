@@ -19,5 +19,15 @@
     "source": "SpicyPrivacy Blog -- 2",
     "date": "October 11, 2026",
     "authors": "Same SpicyPrivacy Research Team"
+  },
+  {
+    "id": 3,
+    "title": "The Data Hot Potato: Why South Asia's Privacy Problem Isn't Legal, It's Territorial",
+    "description": "In South Asia, the real barrier to data protection isn't the law — it's a corporate game of hot potato over who actually owns the data, and who answers when it leaks.",
+    "tags": ["Privacy"],
+    "link": "https://spicyprivacy.medium.com/the-data-hot-potato-why-south-asias-privacy-problem-isn-t-legal-it-s-territorial-3a20c245e5e1",
+    "source": "",
+    "date": "August 9, 2026",
+    "authors": "Arshit Srivastava"
   }
 ]
