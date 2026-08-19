@@ -28,5 +28,15 @@
     "source": "",
     "date": "August 9, 2026",
     "authors": "Arshit Srivastava"
+  },
+  {
+    "id": 4,
+    "title": "Forty Years in the Making: The Long Road to GDPR",
+    "description": "While India's privacy law sprang from one 2017 verdict, GDPR rested on forty years of scaffolding — from the 1950 ECHR to the Charter — before it became enforceable.",
+    "tags": ["Privacy", "Trending"],
+    "link": "https://spicyprivacy.medium.com/forty-years-in-the-making-the-long-road-to-gdpr-e5be98b185da",
+    "source": "",
+    "date": "August 17, 2026",
+    "authors": "Arshit Srivastava"
   }
 ]
