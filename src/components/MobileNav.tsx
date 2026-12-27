@@ -13,6 +13,7 @@ export function MobileNav({ onLinkClick }: { onLinkClick: () => void }) {
   const navLinks = [
     { href: "/services", label: "Services" },
     { href: "/research", label: "Research" },
+    { href: "/benchmarking", label: "Benchmark" },
     { href: "/contact", label: "Reach Out" },
   ];
 

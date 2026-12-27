@@ -1,0 +1,294 @@
+{
+  "asOf": "December 28, 2026",
+  "countries": [
+    {
+      "id": "india",
+      "name": "India",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "December 28, 2026",
+          "title": "Delaware 593, India 45: Testing Legal AI in India",
+          "link": "https://spicyprivacy.medium.com/delaware-593-india-45-testing-legal-ai-in-india-cb491f917483"
+        }
+      ],
+      "attributes": [
+        "Local law",
+        "Citations",
+        "Documents & languages"
+      ],
+      "companies": [
+        {
+          "name": "CaseMine",
+          "does": "Research and drafting (AMICUS AI)",
+          "scores": [
+            80,
+            20,
+            40
+          ],
+          "logo": "/images/benchmarking/casemine-com.webp"
+        },
+        {
+          "name": "Harvey",
+          "does": "Legal AI assistant",
+          "scores": [
+            80,
+            80,
+            60
+          ],
+          "logo": "/images/benchmarking/harvey-ai.webp"
+        },
+        {
+          "name": "Jupitice",
+          "does": "Case management with an AI assistant",
+          "scores": [
+            60,
+            0,
+            40
+          ],
+          "logo": "/images/benchmarking/jupitice-com.webp"
+        },
+        {
+          "name": "Lexi",
+          "does": "Research, drafting and review",
+          "scores": [
+            80,
+            60,
+            100
+          ],
+          "logo": "/images/benchmarking/getlexi-io.webp"
+        },
+        {
+          "name": "Lucio AI",
+          "does": "Research, drafting and review",
+          "scores": [
+            40,
+            40,
+            60
+          ],
+          "logo": "/images/benchmarking/lucio-ai.webp"
+        },
+        {
+          "name": "Manupatra AI",
+          "does": "Legal research",
+          "scores": [
+            60,
+            40,
+            80
+          ],
+          "logo": "/images/benchmarking/manupatra-com.webp"
+        },
+        {
+          "name": "OnSpot Legal",
+          "does": "Legal AI assistant",
+          "scores": [
+            40,
+            20,
+            60
+          ],
+          "logo": "/images/benchmarking/onspotlegal-com.webp"
+        },
+        {
+          "name": "SCC Online AI",
+          "does": "Legal research",
+          "scores": [
+            60,
+            40,
+            0
+          ],
+          "logo": "/images/benchmarking/scconline-com.webp"
+        },
+        {
+          "name": "Adalat AI",
+          "does": "Court transcription",
+          "scores": [
+            0,
+            0,
+            80
+          ],
+          "logo": "/images/benchmarking/adalat-ai.webp"
+        },
+        {
+          "name": "Credgenics",
+          "does": "Debt collection",
+          "scores": [
+            0,
+            0,
+            60
+          ],
+          "logo": "/images/benchmarking/credgenics-com.webp"
+        },
+        {
+          "name": "Leegality",
+          "does": "E-signing and e-stamping",
+          "logo": "/images/benchmarking/leegality-com.webp",
+          "scores": [
+            0,
+            0,
+            80
+          ]
+        },
+        {
+          "name": "SimpliContract",
+          "does": "Contract management",
+          "logo": "/images/benchmarking/simplicontract-com.webp",
+          "scores": [
+            0,
+            20,
+            40
+          ]
+        },
+        {
+          "name": "Sirion",
+          "does": "Contract management",
+          "logo": "/images/benchmarking/sirion-ai.webp",
+          "scores": [
+            0,
+            20,
+            60
+          ]
+        },
+        {
+          "name": "SpotDraft",
+          "does": "Contract management",
+          "scores": [
+            0,
+            20,
+            60
+          ],
+          "logo": "/images/benchmarking/spotdraft-com.webp"
+        }
+      ]
+    },
+    {
+      "id": "uae",
+      "name": "UAE",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "December 28, 2026",
+          "title": "The UAE Is Not One Exam: Testing Legal AI",
+          "link": "https://spicyprivacy.medium.com/the-uae-is-not-one-exam-testing-legal-ai-57eefa3f7dba"
+        }
+      ],
+      "attributes": [
+        "Local law",
+        "Citations",
+        "Documents & languages"
+      ],
+      "companies": [
+        {
+          "name": "AlQuanun AI",
+          "does": "UAE law research",
+          "scores": [
+            80,
+            60,
+            100
+          ],
+          "logo": "/images/benchmarking/alquanun-com.webp"
+        },
+        {
+          "name": "asly",
+          "does": "UAE law research",
+          "scores": [
+            80,
+            60,
+            60
+          ],
+          "logo": "/images/benchmarking/asly-ai.webp"
+        },
+        {
+          "name": "HAQQ",
+          "does": "Legal AI assistant",
+          "scores": [
+            60,
+            40,
+            80
+          ],
+          "logo": "/images/benchmarking/haqq-ai.webp"
+        },
+        {
+          "name": "Harvey",
+          "does": "Legal AI assistant",
+          "scores": [
+            40,
+            80,
+            80
+          ],
+          "logo": "/images/benchmarking/harvey-ai.webp"
+        },
+        {
+          "name": "Legora",
+          "does": "Legal AI assistant",
+          "scores": [
+            0,
+            20,
+            100
+          ],
+          "logo": "/images/benchmarking/legora-com.webp"
+        },
+        {
+          "name": "Lexis+ with Protégé",
+          "does": "Research and drafting",
+          "owner": "LexisNexis",
+          "scores": [
+            60,
+            80,
+            60
+          ],
+          "logo": "/images/benchmarking/lexisnexis-com.webp"
+        },
+        {
+          "name": "Nexala AI",
+          "does": "UAE law research",
+          "scores": [
+            80,
+            60,
+            80
+          ],
+          "logo": "/images/benchmarking/nexala-ai.webp"
+        },
+        {
+          "name": "Qadi",
+          "does": "Research, drafting and review",
+          "scores": [
+            60,
+            40,
+            80
+          ],
+          "logo": "/images/benchmarking/qadiai-com.webp"
+        },
+        {
+          "name": "Qanooni",
+          "does": "Drafting and review",
+          "scores": [
+            0,
+            20,
+            60
+          ],
+          "logo": "/images/benchmarking/qanooni-ai.webp"
+        },
+        {
+          "name": "realLaw AI",
+          "does": "UAE law research",
+          "scores": [
+            60,
+            20,
+            60
+          ],
+          "logo": "/images/benchmarking/reallaw-ai.webp"
+        },
+        {
+          "name": "OnSpot Legal",
+          "does": "Legal AI assistant",
+          "scores": [
+            0,
+            20,
+            20
+          ],
+          "logo": "/images/benchmarking/onspotlegal-com.webp"
+        }
+      ]
+    }
+  ]
+}
