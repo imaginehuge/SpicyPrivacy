@@ -1,5 +1,15 @@
 [
   {
+    "id": 12,
+    "title": "Your Bank Lost Your Data. Must It Tell You?",
+    "description": "SBI told investors about its data leak before its customers. What Indian banks owe you today, and what changes in May 2027.",
+    "tags": ["Privacy", "Security", "Trending"],
+    "link": "https://spicyprivacy.medium.com/your-bank-lost-your-data-must-it-tell-you-390c8687a2f2",
+    "source": "",
+    "date": "December 31, 2026",
+    "authors": "Arshit Srivastava"
+  },
+  {
     "id": 11,
     "title": "Can India Switch Off a Teenager’s Chatbot?",
     "description": "India’s draft rules turn AI chatbots off for ages 13 to 15, but may miss the companion apps that matter most.",
